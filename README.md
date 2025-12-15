@@ -13,8 +13,8 @@ The registration process is straightforward with most money transfer services. S
 Most providers offer completely free registration, making it easy to compare services before committing to a transfer. Furthermore, many platforms allow you to send smaller amounts immediately after basic registration.
 ## Verify your identity with required documents
 For security purposes, you'll need to verify your identity before sending larger sums. With Western Union, for instance, you can send up to £799.99 without additional verification, but higher amounts require ID verification. Generally, you'll need to submit:
-•	A valid government-issued photo ID (passport, driver's license, or national ID card)
-•	Proof of your current address (utility bill or bank statement dated within 3 months)
+1.	A valid government-issued photo ID (passport, driver's license, or national ID card)
+2.  Proof of your current address (utility bill or bank statement dated within 3 months)
 Most verification checks happen within 5 minutes, though some may take 24-48 hours for completion. Hence, it's best to complete this step before you urgently need to send money.
 ## Step 2: Start your transfer from the UK
 Once your account is set up, it's time to begin the actual transfer process. The next steps involve specifying details about where and how much money you're sending.
@@ -31,9 +31,9 @@ Take note that certain purposes are explicitly prohibited by the RBI, including 
 After selecting your transfer amount, you'll need to choose how you want to send the money and how your recipient will receive it. These options affect both convenience and speed.
 ## Receive via bank account, cash pickup, or wallet
 Your recipient in India has several collection options:
-•	Bank account transfer: Money goes directly to your recipient's Indian bank account, typically arriving the same day for personal accounts
-•	Bank account transfer: Money goes directly to your recipient's Indian bank account, typically arriving the same day for personal accounts
-•	Paytm wallet: Recipients can receive funds electronically to their Paytm wallet, accessible 24/7 from anywhere in India
+1.	Bank account transfer: Money goes directly to your recipient's Indian bank account, typically arriving the same day for personal accounts
+2.	Bank account transfer: Money goes directly to your recipient's Indian bank account, typically arriving the same day for personal accounts
+3.	Paytm wallet: Recipients can receive funds electronically to their Paytm wallet, accessible 24/7 from anywhere in India
 Primarily, bank transfers require the recipient's full name (matching their bank statement exactly), bank name, branch name, IFSC code, account number, and mobile number.
 ## Save recipient details for future transfers
 Once you've sent money to someone, save their details in your account. This simple step eliminates repetitive data entry for future transfers. In addition, many providers allow you to schedule regular transfers, which is particularly useful if you're sending money to India frequently.
@@ -42,9 +42,9 @@ Regardless of which method you choose, you'll typically receive a tracking numbe
 Now that you've selected your preferred delivery method, it's time to complete the payment and monitor your transfer.
 ## Pay using bank transfer, card, or cash
 Choosing how to pay affects both cost and speed:
-•	Bank transfers are typically the cheapest option although slightly slower than card payments. They're ideal for larger amounts, often with minimal or no fees.
-•	Debit cards offer quick processing with moderate fees (around 1.22% with Wise).
-•	Credit cards provide convenience but come with higher costs up to 2.79% with some providers.
+1.	Bank transfers are typically the cheapest option although slightly slower than card payments. They're ideal for larger amounts, often with minimal or no fees.
+2.	Debit cards offer quick processing with moderate fees (around 1.22% with Wise).
+3.	Credit cards provide convenience but come with higher costs up to 2.79% with some providers.
 Throughout the process, some providers like ICICI Bank UK allow instant money transfers with confirmed exchange rates.
 ## Get your MTCN or tracking number
 Upon completing your transaction, you'll receive a unique reference number. For Western Union transfers, this is a 10-digit Money Transfer Control Number (MTCN) that appears on your receipt or confirmation email.
